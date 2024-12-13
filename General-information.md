@@ -8,6 +8,6 @@ To complete the English challenge, we use a platform named Voxy that has a gener
 
 Externally, there are many potential websites or applications that could help us track our progress, but none of them cover all the functionalities we need. This forces us to use more than one application, making the process more tedious.
 
-##Web Application Diagram
+## Web Application Diagram
 
-
+<img src="https://github.com/user-attachments/assets/8fdced81-f341-4b1d-8386-a22e98e37cc0" alt="Arquitectura del sistema" width="600">
